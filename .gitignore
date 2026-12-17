@@ -1,0 +1,15 @@
+.vscode/
+
+__pycache__/
+
+.pytest_cache
+
+Thumbs.db
+Desktop.ini
+
+*.pyc
+venv/
+.venv/
+
+checklist.docx
+checklist.pdf
