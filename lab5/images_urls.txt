@@ -1,0 +1,10 @@
+https://www.selenium.dev/images/used-by/wikimedia-foundation.svg
+https://www.selenium.dev/images/used-by/openstack.svg
+https://www.selenium.dev/images/used-by/jenkins.svg
+https://www.selenium.dev/images/used-by/drupal.svg
+https://www.selenium.dev/images/sponsors/browserstack.png
+https://www.selenium.dev/images/sponsors/testmu-ai.png
+https://www.selenium.dev/images/sponsors/bright-data.png
+https://www.selenium.dev/images/sponsors/applitools.png
+https://www.selenium.dev/images/sponsors/thordata.svg
+https://www.netlify.com/v3/img/components/netlify-light.svg
